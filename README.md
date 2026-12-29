@@ -1,7 +1,20 @@
 # TrustGuard for Agents
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-0.1-blue.svg)
+![UNKNOWN? → fail closed](https://img.shields.io/badge/UNKNOWN%3F_%E2%86%92_fail_closed-red)
+
+**Welcome!** If your AI agent installs tools, packages, or models on
+your behalf, TrustGuard gives you a simple, auditable way to decide
+what gets in — and what stays out. Start with the
+[Quickstart](#quickstart) below, read the full rules in
+[`SPEC.md`](SPEC.md), and adapt the procedure to your own setup.
+TrustGuard is free and open source under the [MIT License](LICENSE).
+
 A fail-closed security gate procedure for AI agent setups that install
 third-party tools, packages, and models.
+
+**Languages:** **English** | [Deutsch](README.de.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [हिन्दी](README.hi.md) | [Español](README.es.md) | [Português](README.pt.md) | [Français](README.fr.md) | [Русский](README.ru.md) | [العربية](README.ar.md)
 
 ## The problem
 
@@ -79,4 +92,4 @@ Those decisions belong in your own operating notes, not in this spec.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see [LICENSE](LICENSE).
